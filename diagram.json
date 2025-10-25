@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "author": "sukun dev",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-c3-devkitm-1",
+      "id": "esp",
+      "top": -0.3,
+      "left": 101.82,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-microphone",
+      "id": "mic",
+      "top": -74.58,
+      "left": 254.19,
+      "attrs": {}
+    },
+    {
+      "type": "board-ssd1306",
+      "id": "oled1",
+      "top": -131.26,
+      "left": 96.23,
+      "attrs": {
+        "i2cAddress": "0x3c"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 198.2,
+      "left": 9.6,
+      "attrs": {
+        "color": "green",
+        "xray": "1"
+      }
+    },
+    {
+      "type": "wokwi-mpu6050",
+      "id": "imu1",
+      "top": 23.02,
+      "left": 290.32,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 187.2,
+      "left": -38.95,
+      "rotate": 90,
+      "attrs": {
+        "value": "1000"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:TX",
+      "$serialMonitor:RX",
+      "",
+      []
+    ],
+    [
+      "esp:RX",
+      "$serialMonitor:TX",
+      "",
+      []
+    ],
+    [
+      "oled1:GND",
+      "esp:GND.1",
+      "black",
+      [
+        "h-105.6",
+        "v144"
+      ]
+    ],
+    [
+      "oled1:VCC",
+      "esp:3V3.1",
+      "red",
+      [
+        "h-86.25",
+        "v153.6"
+      ]
+    ],
+    [
+      "oled1:SCL",
+      "esp:9",
+      "green",
+      [
+        "h86.7",
+        "v105.6"
+      ]
+    ],
+    [
+      "oled1:SDA",
+      "esp:8",
+      "green",
+      [
+        "h67.27",
+        "v115.2"
+      ]
+    ],
+    [
+      "btn1:1.l",
+      "esp:3V3.1",
+      "red",
+      [
+        "v-105.6",
+        "h48",
+        "v-76.8"
+      ]
+    ],
+    [
+      "btn1:2.l",
+      "r1:2",
+      "black",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "r1:1",
+      "esp:GND.1",
+      "black",
+      [
+        "v-67.2",
+        "h38.4",
+        "v-76.8"
+      ]
+    ],
+    [
+      "esp:D2",
+      "btn1:2.r",
+      "green",
+      [
+        "h-28.8",
+        "v67.2",
+        "h-0.2"
+      ]
+    ],
+    [
+      "btn1:2.r",
+      "esp:7",
+      "green",
+      [
+        "h153.8",
+        "v-143.8"
+      ]
+    ],
+    [
+      "imu1:VCC",
+      "esp:3V3.1",
+      "red",
+      [
+        "v-48",
+        "h-307.12",
+        "v48"
+      ]
+    ],
+    [
+      "imu1:GND",
+      "esp:GND.1",
+      "black",
+      [
+        "v-38.4",
+        "h-249.52"
+      ]
+    ],
+    [
+      "mic:1",
+      "esp:GND.1",
+      "black",
+      [
+        "v19.2",
+        "h-163.2"
+      ]
+    ],
+    [
+      "mic:2",
+      "esp:4",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "imu1:SDA",
+      "esp:8",
+      "green",
+      [
+        "v38.4",
+        "h-134.32"
+      ]
+    ],
+    [
+      "imu1:SCL",
+      "esp:9",
+      "green",
+      [
+        "v0"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}
