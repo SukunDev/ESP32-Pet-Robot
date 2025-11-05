@@ -14,8 +14,8 @@ Adafruit_SSD1306 display(SCREEN_WIDTH, SCREEN_HEIGHT, &Wire, OLED_RESET);
 Adafruit_MPU6050 mpu;
 RoboEyesManager roboEyesManager(display);
 
-#define I2C_SDA_PIN 8
-#define I2C_SCL_PIN 9
+#define I2C_SDA_PIN 5
+#define I2C_SCL_PIN 6
 
 #define BUTTON_PIN 7
 #define MIC_PIN 4
@@ -131,7 +131,7 @@ void setup()
   Wire.begin(I2C_SDA_PIN, I2C_SCL_PIN);
   Wire.setClock(100000);
 
-  Serial.println("I2C initialized on SDA=8, SCL=9");
+  Serial.println("I2C initialized on SDA=5, SCL=6");
 
   Serial.println("Scanning I2C bus...");
   scanI2C();

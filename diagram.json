@@ -86,24 +86,6 @@
       ]
     ],
     [
-      "oled1:SCL",
-      "esp:9",
-      "green",
-      [
-        "h86.7",
-        "v105.6"
-      ]
-    ],
-    [
-      "oled1:SDA",
-      "esp:8",
-      "green",
-      [
-        "h67.27",
-        "v115.2"
-      ]
-    ],
-    [
       "btn1:1.l",
       "esp:3V3.1",
       "red",
@@ -198,6 +180,22 @@
     [
       "imu1:SCL",
       "esp:9",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "oled1:SCL",
+      "esp:6",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "oled1:SDA",
+      "esp:5",
       "green",
       [
         "v0"
